@@ -1,0 +1,257 @@
+<svg viewBox="0 0 1440 600" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f2f2f2"/>
+    </linearGradient>
+    <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e2e2"/>
+      <stop offset="100%" stop-color="#d0d0d0"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8e8e8e"/>
+      <stop offset="100%" stop-color="#727272"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3a3a"/>
+      <stop offset="100%" stop-color="#262626"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1440" height="600" fill="url(#sky)"/>
+
+  <!-- Distant horizon — faint house silhouettes -->
+  <rect x="0"    y="416" width="160" height="26" fill="#d8d8d8"/>
+  <polygon points="0,416 160,416 80,392"           fill="#d2d2d2"/>
+  <rect x="1280" y="418" width="160" height="24" fill="#d8d8d8"/>
+  <polygon points="1280,418 1440,418 1360,395"     fill="#d2d2d2"/>
+  <!-- Faint far trees -->
+  <rect x="40"   y="408" width="4" height="34" fill="#cccccc"/>
+  <ellipse cx="42"   cy="394" rx="16" ry="20" fill="#d4d4d4"/>
+  <rect x="110"  y="410" width="4" height="32" fill="#cccccc"/>
+  <ellipse cx="112"  cy="397" rx="13" ry="17" fill="#d4d4d4"/>
+  <rect x="1310" y="408" width="4" height="34" fill="#cccccc"/>
+  <ellipse cx="1312" cy="394" rx="15" ry="19" fill="#d4d4d4"/>
+  <rect x="1380" y="410" width="4" height="32" fill="#cccccc"/>
+  <ellipse cx="1382" cy="397" rx="12" ry="16" fill="#d4d4d4"/>
+
+  <!-- GROUND -->
+  <rect x="0" y="440" width="1440" height="160" fill="url(#gnd)"/>
+  <!-- Sidewalk -->
+  <rect x="0" y="440" width="1440" height="16" fill="#d8d8d8"/>
+  <!-- Road -->
+  <rect x="0" y="456" width="1440" height="40" fill="#c8c8c8"/>
+  <line x1="0" y1="476" x2="1440" y2="476" stroke="#b8b8b8" stroke-width="1.5" stroke-dasharray="40 20"/>
+
+  <!-- ============ HOUSE A (large 2-story, left) ============ -->
+  <!-- Body: x=238-420, y=262-440 -->
+  <rect x="238" y="262" width="182" height="178" fill="url(#wall)"/>
+  <!-- Roof -->
+  <polygon points="224,262 434,262 329,188" fill="url(#roof)"/>
+  <!-- Roof right-face shadow -->
+  <polygon points="329,188 434,262 420,262" fill="#1a1a1a" opacity="0.15"/>
+  <!-- Chimney -->
+  <rect x="378" y="198" width="20" height="34" fill="#444444"/>
+  <rect x="374" y="196" width="28" height="5"  fill="#383838"/>
+
+  <!-- 2F windows -->
+  <rect x="258" y="282" width="48" height="48" fill="#dcdcdc"/>
+  <line x1="282" y1="282" x2="282" y2="330" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="258" y1="306" x2="306" y2="306" stroke="#c0c0c0" stroke-width="1"/>
+  <rect x="356" y="282" width="48" height="48" fill="#dcdcdc"/>
+  <line x1="380" y1="282" x2="380" y2="330" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="356" y1="306" x2="404" y2="306" stroke="#c0c0c0" stroke-width="1"/>
+
+  <!-- Floor band -->
+  <rect x="238" y="346" width="182" height="4" fill="#5e5e5e"/>
+
+  <!-- 1F windows -->
+  <rect x="248" y="360" width="56" height="64" fill="#dcdcdc"/>
+  <line x1="276" y1="360" x2="276" y2="424" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="248" y1="392" x2="304" y2="392" stroke="#c0c0c0" stroke-width="1"/>
+  <rect x="356" y="360" width="56" height="64" fill="#dcdcdc"/>
+  <line x1="384" y1="360" x2="384" y2="424" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="356" y1="392" x2="412" y2="392" stroke="#c0c0c0" stroke-width="1"/>
+
+  <!-- Front door -->
+  <rect x="308" y="392" width="38" height="48" fill="#262626" rx="2"/>
+  <circle cx="340" cy="420" r="2.5" fill="#a0a0a0"/>
+  <rect x="315" y="396" width="24" height="15" fill="#888888" opacity="0.35"/>
+
+  <!-- Walkway -->
+  <rect x="315" y="440" width="24" height="8" fill="#cccccc"/>
+
+  <!-- Front fence -->
+  <rect x="238" y="432" width="182" height="3" fill="#9a9a9a"/>
+  <rect x="238" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="285" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="308" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="346" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="416" y="426" width="4" height="12" fill="#909090"/>
+
+  <!-- Garden tree (left of house A) -->
+  <rect x="242" y="390" width="5" height="52" fill="#707070"/>
+  <ellipse cx="244" cy="372" rx="22" ry="28" fill="#828282"/>
+  <ellipse cx="244" cy="358" rx="15" ry="20" fill="#8e8e8e"/>
+
+  <!-- ============ LOW-RISE APARTMENT 低層マンション (x=450-622) ============ -->
+  <!-- Rooftop equipment -->
+  <rect x="476" y="296" width="10" height="12" fill="#585858"/>
+  <rect x="578" y="293" width="14" height="14" fill="#585858"/>
+  <rect x="548" y="298" width="8"  height="10" fill="#606060"/>
+  <!-- Parapet (roof edge) -->
+  <rect x="446" y="306" width="178" height="9" fill="#464646"/>
+  <!-- Building body (3 floors) -->
+  <rect x="452" y="315" width="168" height="125" fill="#888888"/>
+  <!-- Floor dividers -->
+  <rect x="452" y="357" width="168" height="3" fill="#686868"/>
+  <rect x="452" y="399" width="168" height="3" fill="#686868"/>
+  <!-- 3F windows (y=322) -->
+  <rect x="462" y="322" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="493" y="322" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="524" y="322" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="555" y="322" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="586" y="322" width="22" height="26" fill="#dcdcdc"/>
+  <!-- 2F windows (y=365) -->
+  <rect x="462" y="365" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="493" y="365" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="524" y="365" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="555" y="365" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="586" y="365" width="22" height="26" fill="#dcdcdc"/>
+  <!-- 1F windows (skip center for entrance) -->
+  <rect x="462" y="407" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="493" y="407" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="555" y="407" width="22" height="26" fill="#dcdcdc"/>
+  <rect x="586" y="407" width="22" height="26" fill="#dcdcdc"/>
+  <!-- Common entrance (center 1F) -->
+  <rect x="518" y="408" width="36" height="32" fill="#282828" rx="1"/>
+  <rect x="525" y="412" width="22" height="18" fill="#4a4a4a" opacity="0.6"/>
+  <!-- Balcony rails -->
+  <line x1="452" y1="352" x2="620" y2="352" stroke="#787878" stroke-width="1.5"/>
+  <line x1="452" y1="394" x2="620" y2="394" stroke="#787878" stroke-width="1.5"/>
+  <!-- Front path -->
+  <rect x="527" y="440" width="18" height="8" fill="#cccccc"/>
+  <!-- Small tree beside apartment -->
+  <rect x="436" y="400" width="4" height="42" fill="#727272"/>
+  <ellipse cx="438" cy="384" rx="16" ry="21" fill="#838383"/>
+
+  <!-- ============ HOUSE B (bungalow + carport, center) ============ -->
+  <!-- Carport: x=644-712, House: x=712-868 -->
+
+  <!-- Carport roof (flat-ish) -->
+  <polygon points="632,378 720,378 720,362 632,368" fill="#484848"/>
+  <!-- Carport body -->
+  <rect x="634" y="368" width="86" height="72" fill="#a8a8a8" opacity="0.6"/>
+  <!-- Carport pillars -->
+  <rect x="632" y="367" width="6" height="73" fill="#5a5a5a"/>
+  <rect x="714" y="378" width="6" height="62" fill="#5a5a5a"/>
+  <!-- Garage door -->
+  <rect x="640" y="388" width="72" height="52" fill="#cacaca"/>
+  <line x1="640" y1="403" x2="712" y2="403" stroke="#b4b4b4" stroke-width="1"/>
+  <line x1="640" y1="417" x2="712" y2="417" stroke="#b4b4b4" stroke-width="1"/>
+  <line x1="640" y1="430" x2="712" y2="430" stroke="#b4b4b4" stroke-width="1"/>
+  <line x1="676" y1="388" x2="676" y2="440" stroke="#b4b4b4" stroke-width="1"/>
+
+  <!-- Main bungalow body: x=718-870, y=358-440 -->
+  <rect x="718" y="358" width="152" height="82" fill="url(#wall)"/>
+  <!-- Roof (low pitch) -->
+  <polygon points="708,358 882,358 795,310" fill="url(#roof)"/>
+  <polygon points="795,310 882,358 872,358" fill="#1a1a1a" opacity="0.12"/>
+
+  <!-- Windows -->
+  <rect x="734" y="376" width="46" height="44" fill="#dcdcdc"/>
+  <line x1="757" y1="376" x2="757" y2="420" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="734" y1="398" x2="780" y2="398" stroke="#c0c0c0" stroke-width="1"/>
+  <rect x="824" y="376" width="38" height="44" fill="#dcdcdc"/>
+  <line x1="843" y1="376" x2="843" y2="420" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="824" y1="398" x2="862" y2="398" stroke="#c0c0c0" stroke-width="1"/>
+
+  <!-- Door -->
+  <rect x="780" y="400" width="36" height="40" fill="#262626" rx="1"/>
+  <circle cx="811" cy="423" r="2" fill="#a0a0a0"/>
+
+  <!-- Walkway -->
+  <rect x="787" y="440" width="22" height="8" fill="#cccccc"/>
+  <!-- Hedge -->
+  <rect x="718" y="432" width="152" height="5" rx="2.5" fill="#929292"/>
+
+  <!-- ============ VACANT LAND PLOT 2 (main feature, large) ============ -->
+  <!-- x=902-1112, w=210 -->
+  <rect x="902" y="380" width="210" height="60" fill="#d6d6d6"/>
+  <!-- Texture patches -->
+  <rect x="912" y="387" width="80" height="48" fill="#cccccc" opacity="0.6"/>
+  <rect x="1012" y="390" width="88" height="42" fill="#dedede" opacity="0.5"/>
+  <!-- Boundary -->
+  <rect x="902" y="380" width="210" height="3" fill="#8a8a8a"/>
+  <rect x="902" y="437" width="210" height="3" fill="#8a8a8a"/>
+  <rect x="902" y="380" width="3" height="60" fill="#8a8a8a"/>
+  <rect x="1109" y="380" width="3" height="60" fill="#8a8a8a"/>
+  <!-- Corner stakes (prominent) -->
+  <rect x="897" y="368" width="9" height="19" fill="#606060"/>
+  <rect x="1104" y="368" width="9" height="19" fill="#606060"/>
+  <rect x="897" y="437" width="9" height="14" fill="#606060"/>
+  <rect x="1104" y="437" width="9" height="14" fill="#606060"/>
+  <!-- Survey lines -->
+  <line x1="902" y1="408" x2="1112" y2="408" stroke="#9e9e9e" stroke-width="1" stroke-dasharray="10 6"/>
+  <line x1="1007" y1="380" x2="1007" y2="440" stroke="#9e9e9e" stroke-width="1" stroke-dasharray="8 5"/>
+  <!-- For-sale sign (prominent) -->
+  <rect x="998" y="308" width="5" height="74" fill="#7e7e7e"/>
+  <rect x="976" y="292" width="52" height="26" fill="#f5f5f5" stroke="#8e8e8e" stroke-width="1.5" rx="2"/>
+  <text x="1002" y="307" font-family="sans-serif" font-size="10" fill="#383838" text-anchor="middle" font-weight="700">売　地</text>
+  <text x="1002" y="317" font-family="sans-serif" font-size="7"  fill="#686868" text-anchor="middle">For Sale</text>
+  <!-- Tree beside plot -->
+  <rect x="886" y="390" width="5" height="52" fill="#727272"/>
+  <ellipse cx="888" cy="373" rx="20" ry="26" fill="#808080"/>
+  <ellipse cx="888" cy="360" rx="14" ry="18" fill="#8c8c8c"/>
+
+  <!-- ============ HOUSE C (2-story, right) ============ -->
+  <!-- Body: x=1130-1302, y=270-440 -->
+  <rect x="1130" y="270" width="172" height="170" fill="url(#wall)"/>
+  <!-- Roof -->
+  <polygon points="1116,270 1316,270 1216,194" fill="url(#roof)"/>
+  <polygon points="1216,194 1316,270 1302,270" fill="#1a1a1a" opacity="0.14"/>
+  <!-- Chimney -->
+  <rect x="1260" y="206" width="20" height="32" fill="#444444"/>
+  <rect x="1256" y="204" width="28" height="5" fill="#383838"/>
+
+  <!-- 2F windows -->
+  <rect x="1150" y="288" width="48" height="46" fill="#dcdcdc"/>
+  <line x1="1174" y1="288" x2="1174" y2="334" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="1150" y1="311" x2="1198" y2="311" stroke="#c0c0c0" stroke-width="1"/>
+  <rect x="1246" y="288" width="46" height="46" fill="#dcdcdc"/>
+  <line x1="1269" y1="288" x2="1269" y2="334" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="1246" y1="311" x2="1292" y2="311" stroke="#c0c0c0" stroke-width="1"/>
+
+  <!-- Floor band -->
+  <rect x="1130" y="350" width="172" height="4" fill="#5e5e5e"/>
+
+  <!-- 1F windows -->
+  <rect x="1142" y="362" width="54" height="62" fill="#dcdcdc"/>
+  <line x1="1169" y1="362" x2="1169" y2="424" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="1142" y1="393" x2="1196" y2="393" stroke="#c0c0c0" stroke-width="1"/>
+  <rect x="1246" y="362" width="46" height="62" fill="#dcdcdc"/>
+  <line x1="1269" y1="362" x2="1269" y2="424" stroke="#c0c0c0" stroke-width="1"/>
+  <line x1="1246" y1="393" x2="1292" y2="393" stroke="#c0c0c0" stroke-width="1"/>
+
+  <!-- Front door -->
+  <rect x="1200" y="393" width="38" height="47" fill="#262626" rx="2"/>
+  <circle cx="1232" cy="420" r="2.5" fill="#a0a0a0"/>
+  <rect x="1207" y="397" width="24" height="15" fill="#888888" opacity="0.35"/>
+
+  <!-- Walkway -->
+  <rect x="1207" y="440" width="24" height="8" fill="#cccccc"/>
+
+  <!-- Front fence -->
+  <rect x="1130" y="432" width="172" height="3" fill="#9a9a9a"/>
+  <rect x="1130" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="1195" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="1218" y="426" width="4" height="12" fill="#909090"/>
+  <rect x="1298" y="426" width="4" height="12" fill="#909090"/>
+
+  <!-- Tree right of house C -->
+  <rect x="1308" y="392" width="5" height="50" fill="#727272"/>
+  <ellipse cx="1310" cy="374" rx="22" ry="28" fill="#848484"/>
+  <ellipse cx="1310" cy="361" rx="15" ry="20" fill="#909090"/>
+
+</svg>

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans-jp), "Noto Sans JP", sans-serif;
+  --font-display: var(--font-noto-serif-jp), "Noto Serif JP", serif;
+
+  --color-background: oklch(0.99 0.000 0);
+  --color-foreground: oklch(0.09 0.000 0);
+  --color-border: oklch(0.90 0.000 0);
+  --color-primary: oklch(0.09 0.000 0);
+  --color-primary-foreground: oklch(0.99 0.000 0);
+  --color-muted: oklch(0.97 0.000 0);
+  --color-muted-foreground: oklch(0.50 0.000 0);
+  --color-destructive: oklch(0.577 0.245 27.325);
+
+  /* =================================================================
+   * ▼ デザインカスタマイズ — カラーテーマ
+   *
+   * oklch(明度  彩度  色相) の「色相」を変えると全体のカラーが変わります
+   *
+   * 色相の目安:
+   *   0  / 360 = 赤
+   *   60        = 黄
+   *   120       = 黄緑
+   *   155       = グリーン
+   *   200       = 青
+   *   255       = ネイビー（現在）
+   *   300       = 紫
+   *
+   * 変更例（グリーンにしたい場合）:
+   *   下記 255 を全て 155 に置き換えるだけで OK
+   * ================================================================= */
+  --color-zinc-950: oklch(0.18 0.14 255);
+  --color-zinc-900: oklch(0.23 0.14 255);
+  --color-zinc-800: oklch(0.30 0.13 255);
+  --color-zinc-700: oklch(0.38 0.12 255);
+  --color-zinc-600: oklch(0.47 0.10 255);
+  --color-zinc-500: oklch(0.56 0.08 255);
+  --color-zinc-400: oklch(0.67 0.06 255);
+  --color-zinc-300: oklch(0.81 0.04 255);
+  --color-zinc-200: oklch(0.90 0.02 255);
+  --color-zinc-100: oklch(0.95 0.01 255);
+  --color-zinc-50:  oklch(0.98 0.005 255);
+  /* ▲ デザインカスタマイズ ここまで ================================ */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-feature-settings: "kern" 1, "liga" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .section-padding {
+    @apply py-20 px-4 sm:px-6 lg:px-8;
+  }
+  .container-wide {
+    @apply max-w-6xl mx-auto;
+  }
+  .section-title {
+    @apply font-display text-3xl sm:text-4xl font-bold text-zinc-950 mb-4;
+  }
+  .section-subtitle {
+    @apply text-zinc-500 text-lg leading-relaxed;
+  }
+  .section-divider {
+    @apply w-12 h-0.5 bg-zinc-800 mb-6;
+  }
+}
